@@ -1,4 +1,4 @@
-![](../images/charts-android.gif)  ![](../images/charts-ios.gif)
+![](images/charts-android.gif)  ![](images/charts-ios.gif)
 
 Chart Types
 * [[Bar Charts|bar-charts]]
