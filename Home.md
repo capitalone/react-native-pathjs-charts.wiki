@@ -1,3 +1,5 @@
+![](../images/charts-android.gif)  ![](../images/charts-ios.gif)
+
 Chart Types
 * [[Bar Charts|bar-charts]]
 * [[Pie Charts|pie-charts]]
