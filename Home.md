@@ -1,4 +1,4 @@
-![](https://github.com/capitalone/react-native-pathjs-charts/wiki/images/charts-android.gif)  ![](https://github.com/capitalone/react-native-pathjs-charts/wiki/images/charts-ios.gif)
+![](https://github.com/capitalone/react-native-pathjs-charts/wiki/images/chart-screenshots.png)
 
 Chart Types
 * [[Bar Charts|bar-charts]]
